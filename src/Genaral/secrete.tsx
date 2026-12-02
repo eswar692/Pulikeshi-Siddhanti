@@ -4,7 +4,7 @@ const whatsapp_number = "919845594491";
 const company_name = "Pulikeshi Siddhanti";
 const person_name = "Pulikeshi Siddhanti";
 
-const website_url = "https://www.mahaveerjyothish.in/";
+const website_url = "https://pulikeshisiddhanti.in/";
 
 export {
   phone_number,
