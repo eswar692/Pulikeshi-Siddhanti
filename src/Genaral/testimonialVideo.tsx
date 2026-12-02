@@ -11,49 +11,47 @@ type VideoTestimonial = {
 
 const videoTestimonials: VideoTestimonial[] = [
    {
-    src: "IMG_1709.MOV",
+    src: "https://pub-90832dd9d8854c2b821988f6f7187c4e.r2.dev/pulikeshi/IMG_1709.MOV",
     poster: "",
   },
   {
-    src: "IMG_1708_gtz8uu.mov",
+    src: "https://pub-90832dd9d8854c2b821988f6f7187c4e.r2.dev/pulikeshi/IMG_1708_gtz8uu.mov",
     poster: "",
   },
   {
-    src: "img-1712_v2BvK7jt.mp4",
+    src: "https://pub-90832dd9d8854c2b821988f6f7187c4e.r2.dev/pulikeshi/img-1712_v2BvK7jt.mp4",
     poster: "",
   },
   {
-    src: "IMG_1956.MOV",
+    src: "https://pub-90832dd9d8854c2b821988f6f7187c4e.r2.dev/pulikeshi/IMG_1956.MOV",
+    poster: "",
+  },
+  {
+    src: "https://pub-90832dd9d8854c2b821988f6f7187c4e.r2.dev/pulikeshi/img-1722-iqjvrh2x_vnFjnBnm.mp4",
+    poster: "",
+  },
+  
+   {
+    src: "https://pub-90832dd9d8854c2b821988f6f7187c4e.r2.dev/pulikeshi/compressed-video.mp4",
     poster: "",
   },
    {
-    src: "compressed-video.mp4",
-    poster: "",
-  },
-   {
-    src: "img-1722-iqjvrh2x_vnFjnBnm.mp4",
+    src: "https://pub-90832dd9d8854c2b821988f6f7187c4e.r2.dev/pulikeshi/IMG_1692.MOV",
     poster: "",
   },
    
    {
-    src: "IMG_1692.MOV",
+    src: "https://pub-90832dd9d8854c2b821988f6f7187c4e.r2.dev/pulikeshi/IMG_1710.MOV",
     poster: "",
   },
   {
-    src: "IMG_1710.MOV",
+    src: "https://pub-90832dd9d8854c2b821988f6f7187c4e.r2.dev/pulikeshi/IMG_1886.MOV",
     poster: "",
   },
   {
-    src: "IMG_1886.MOV",
+    src: "https://pub-90832dd9d8854c2b821988f6f7187c4e.r2.dev/pulikeshi/IMG_1719.MOV",
     poster: "",
   },
-  {
-    src: "IMG_1719.MOV",
-    poster: "",
-  },
- 
-  
- 
   
  
  

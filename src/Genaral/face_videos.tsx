@@ -13,15 +13,15 @@ type GurujiVideo = {
 
 const videos: GurujiVideo[] = [
   {
-    src: "IMG_1960.MOV",
+    src: "https://pub-90832dd9d8854c2b821988f6f7187c4e.r2.dev/pulikeshi/IMG_1960.MOV",
     title: "Guidance & Insights",
   },
   {
-    src: "IMG_1961-compressed (1) (1).mp4",
+    src: "https://pub-90832dd9d8854c2b821988f6f7187c4e.r2.dev/pulikeshi/IMG_1961-compressed%20(1)%20(1).mp4",
     title: "Astrology Guidance",
   },
   {
-    src: "img-1959_OYQx6RuZ-compressed.mp4",
+    src: "https://pub-90832dd9d8854c2b821988f6f7187c4e.r2.dev/pulikeshi/img-1959_OYQx6RuZ-compressed.mp4",
     title: "Life & Relationships",
   },
   
